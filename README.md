@@ -1,7 +1,18 @@
-# Hi there, I'm Seprin Smith 👋
+<h1 align="center">Hi, I'm Seprin Smith 👋</h1>
 
-🎓 **Pre-Final Year Computer Science Engineering Student** \
-🛡️ **Cybersecurity Enthusiast \| Defensive Security \| Networking**
+<h3 align="center">
+  Computer Science Engineering Student • Cybersecurity Enthusiast • Defensive Security
+</h3>
+
+<h3 align="center">
+  Networking • Python • Bash
+</h3>
+
+<p align="center">
+  <strong>Building practical skills • Learning continuously • Exploring cybersecurity</strong>
+</p>
+
+---
 
 ## 💫 About Me
 
@@ -55,4 +66,6 @@ I'm always eager to:
 I'm always open to connecting with people who are interested in
 **technology, networking, cybersecurity, and defensive security**.
 
-**Let's learn, build, defend, and grow together. 🚀**
+<p align="center">
+  <strong>"Let's learn, build, defend, and grow together. 🚀"</strong>
+</p>
