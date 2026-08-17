@@ -1,7 +1,6 @@
 # Hi there, I'm Seprin Smith 👋
 
-🎓 **Pre-Final Year Computer Science Engineering Student** at
-**Panimalar Engineering College, Chennai**\
+🎓 **Pre-Final Year Computer Science Engineering Student** \
 🛡️ **Cybersecurity Enthusiast \| Defensive Security \| Networking**
 
 ## 👨‍💻 About Me
