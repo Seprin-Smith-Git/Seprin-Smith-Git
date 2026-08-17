@@ -3,7 +3,7 @@
 🎓 **Pre-Final Year Computer Science Engineering Student** \
 🛡️ **Cybersecurity Enthusiast \| Defensive Security \| Networking**
 
-## 👨‍💻 About Me
+## 💫 About Me
 
 Hello! I'm **Seprin Smith**, a pre-final year Computer Science
 Engineering student with a strong interest in **cybersecurity,
